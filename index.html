@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Казахстан — Кумыс по 100 тенге!</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        body {
+            background: #f5f7fa;
+            color: #222;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #00a1d6, #00c9a7);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        header h1 {
+            font-size: 2em;
+            margin-bottom: 5px;
+        }
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            background: #ffffff;
+            padding: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            flex-wrap: wrap;
+        }
+        nav button {
+            background: #e9ecef;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 1em;
+            cursor: pointer;
+            transition: 0.2s;
+            font-weight: 600;
+            color: #333;
+        }
+        nav button:hover {
+            background: #00c9a7;
+            color: white;
+        }
+        nav button.active {
+            background: #00a1d6;
+            color: white;
+        }
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 0 15px;
+        }
+        .page {
+            display: none;
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+            animation: fade 0.3s ease;
+        }
+        .page.active {
+            display: block;
+        }
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .promo-banner {
+            background: #ff4757;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            font-size: 1.3em;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(255, 71, 87, 0.3);
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.02); }
+            100% { transform: scale(1); }
+        }
+        .promo-banner span {
+            font-size: 1.6em;
+            display: block;
+            margin-top: 5px;
+        }
+        .content h2 {
+            color: #00a1d6;
+            margin-bottom: 10px;
+        }
+        .content p {
+            margin-bottom: 15px;
+        }
+        .content ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🇰🇿 Казахстан</h1>
+        <p>Земля Великой степи, кумыса и гостеприимства</p>
+    </header>
+
+    <nav>
+        <button class="active" onclick="showPage('home', this)">Главная</button>
+        <button onclick="showPage('about', this)">О Казахстане</button>
+        <button onclick="showPage('kumys', this)">Кумыс</button>
+    </nav>
+
+    <main>
+        <!-- Главная страница -->
+        <div id="home" class="page active">
+            <div class="promo-banner">
+                🥛 РАСПРОДАЖА КУМЫСА! 🥛
+                <span>Всего 100 тенге!</span>
+            </div>
+            <div class="content">
+                <h2>Добро пожаловать!</h2>
+                <p>Казахстан — удивительная страна в самом сердце Евразии. Здесь бескрайние степи, высокие горы, космодром Байконур и, конечно, вкуснейший кумыс!</p>
+                <p>На нашем сайте вы узнаете немного о Казахстане и сможете приобрести настоящий кумыс по невероятной цене — всего 100 тенге за литр!</p>
+                <p><strong>Акция действует на всех страницах сайта!</strong></p>
+            </div>
+        </div>
+
+        <!-- О Казахстане -->
+        <div id="about" class="page">
+            <div class="promo-banner">
+                🥛 РАСПРОДАЖА КУМЫСА! 🥛
+                <span>Всего 100 тенге!</span>
+            </div>
+            <div class="content">
+                <h2>О Казахстане</h2>
+                <p>Казахстан — крупнейшая страна Центральной Азии, девятая по площади в мире. Столица — Астана (Нур-Султан). Государственный язык — казахский, широко используется русский.</p>
+                <ul>
+                    <li>Население: около 20 миллионов человек</li>
+                    <li>Валюта: тенге (₸)</li>
+                    <li>Соседи: Россия, Китай, Кыргызстан, Узбекистан, Туркменистан</li>
+                    <li>Достопримечательности: Чарынский каньон, озеро Балхаш, Медео, Байконур</li>
+                </ul>
+                <p>Казахский народ славится своим гостеприимством и традициями. Одна из главных традиций — угощать гостей кумысом!</p>
+            </div>
+        </div>
+
+        <!-- Кумыс -->
+        <div id="kumys" class="page">
+            <div class="promo-banner">
+                🥛 РАСПРОДАЖА КУМЫСА! 🥛
+                <span>Всего 100 тенге!</span>
+            </div>
+            <div class="content">
+                <h2>Кумыс — напиток здоровья</h2>
+                <p>Кумыс — это кисломолочный напиток из кобыльего молока, традиционный для народов Центральной Азии. Он обладает целебными свойствами, богат витаминами и микроэлементами.</p>
+                <p>Вкус у кумыса освежающий, слегка кисловатый. Его пьют как в будни, так и на праздники. А теперь — внимание!</p>
+                <p style="font-size: 1.4em; color: #ff4757; font-weight: bold; text-align: center; margin: 20px 0;">
+                    🎉 Акция! Литр кумыса — 100 тенге! 🎉
+                </p>
+                <p>Только на нашем сайте! Успейте заказать! (Шутка, но идея хорошая 😄)</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Казахстан — Кумыс по 100 тенге. Сделано с душой для брата.</p>
+    </footer>
+
+    <script>
+        function showPage(pageId, btn) {
+            // Скрыть все страницы
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            // Показать нужную
+            document.getElementById(pageId).classList.add('active');
+            // Переключить активную кнопку
+            document.querySelectorAll('nav button').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+        }
+    </script>
+</body>
+</html>
